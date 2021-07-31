@@ -13,5 +13,5 @@
 - [포르쉐 웹 쇼핑몰 UI](https://github.com/haryan248/Intelligent_Web_Design/wiki/%ED%8F%AC%EB%A5%B4%EC%89%90-%EC%9B%B9-%EC%87%BC%ED%95%91%EB%AA%B0-UI)
 
 ## 📌  프로젝트 결론
-- [기대 효과 및 개선 방향]()
+- [기대 효과 및 개선 방향](https://github.com/haryan248/Intelligent_Web_Design/wiki/%EA%B8%B0%EB%8C%80-%ED%9A%A8%EA%B3%BC-%EB%B0%8F-%EA%B0%9C%EC%84%A0-%EB%B0%A9%ED%96%A5)
 - [수행 후기](https://github.com/haryan248/Intelligent_Web_Design/wiki/%EC%88%98%ED%96%89-%ED%9B%84%EA%B8%B0)
