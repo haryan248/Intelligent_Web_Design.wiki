@@ -15,6 +15,5 @@
 
 ## 시스템 구조
 <p align="center">
-<img src="https://user-images.githubusercontent.com/51049245/127728665-a98294ab-c3d9-4cb6-8f3c-853cf4a82473.png)
-m/51049245/127728640-54f69247-f014-4627-89d9-753cee34d0fd.png">
+<img src="https://user-images.githubusercontent.com/51049245/127728679-d8b4549c-af47-4e64-887a-f88587282775.png">
 <p>
