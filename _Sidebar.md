@@ -9,4 +9,4 @@
 - [기능별 주요 처리 흐름도](https://github.com/haryan248/Intelligent_Web_Design/wiki/%EA%B8%B0%EB%8A%A5%EB%B3%84-%EC%A3%BC%EC%9A%94-%EC%B2%98%EB%A6%AC-%ED%9D%90%EB%A6%84%EB%8F%84)
 
 ## 📌  프로젝트 기능
-- [주요 기능]
+- [주요 기능](https://github.com/haryan248/Intelligent_Web_Design/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
