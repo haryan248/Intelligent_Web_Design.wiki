@@ -14,4 +14,4 @@
 
 ## 📌  프로젝트 결론
 - [기대 효과 및 개선 방향]()
-- [수행 후기]()
+- [수행 후기](https://github.com/haryan248/Intelligent_Web_Design/wiki/%EC%88%98%ED%96%89-%ED%9B%84%EA%B8%B0)
